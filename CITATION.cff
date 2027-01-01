@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use cosmobis, please cite the paper below."
+title: cosmobis
+version: 0.1.0.dev0
+license: BSD-3-Clause
+authors:
+  - family-names: Kou
+    given-names: Raphaël
+preferred-citation:
+  type: article
+  title: "From 3x2pt to 4x3pt: calibrating galaxy bias and intrinsic alignments with galaxy clustering and weak lensing bispectra"
+  authors:
+    - family-names: Kou
+      given-names: Raphaël
+    - family-names: Lewis
+      given-names: Antony
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2611.15471"
+  url: "https://arxiv.org/abs/2611.15471"

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cosmobis"
+version = "0.1.0.dev0"
+description = "Angular bispectra of galaxy clustering, weak lensing and intrinsic alignments, and their covariances."
+readme = "README.md"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [{ name = "Raphaël Kou" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=2", "scipy"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Astronomy",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.urls]
+Repository = "https://github.com/raphkou/cosmobis"
+Paper = "https://arxiv.org/abs/2611.15471"
+
+[project.optional-dependencies]
+ccl = ["pyccl>=3", "camb"]
+pt = ["pyccl>=3", "camb", "fast-pt"]
+fast = ["joblib"]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
